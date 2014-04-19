@@ -2,9 +2,18 @@
 
 ### An easily accessible action to send the developer feedback 
 
+Could be as simple as an email compose window and/or a link to your website contact form. Make it easy for the users to give you feedback!
+
 ### An easily accessible action to post an app review
 
-Try not to spam them with alerts.
+Not talking about those alerts that get in people's way but more subtle buttons that help suggest.
+
+~~~~objc
+- (IBAction)postAReviewAction:(id)sender
+{
+    [[UIApplication sharedApplication] openURL:[NSURL URLWithString:@"itms-apps://itunes.apple.com/app/idXXXXXXXXX"]];
+}
+~~~~
 
 ### Some basic analytics
 
