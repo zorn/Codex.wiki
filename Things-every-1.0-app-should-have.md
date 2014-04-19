@@ -19,3 +19,9 @@ No matter if selling the app, you should make sure to set up something (AppFigur
 ## An about view with version info
 
 Build version and number at a minimum. It's really nice when the repo hash is in there too (more so for private betas).
+
+## An app icon
+
+## A website
+
+Website should have basic info, screenshots, form to contact developer, developer email/twitter handle, link to app store, analytics itself.
