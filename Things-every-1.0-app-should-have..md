@@ -8,6 +8,14 @@ Try not to spam them with alerts.
 
 No need to go overboard, but enough to know how many users you have and what they are doing.
 
+## Crash log catcher
+
+Something to capture and send back crash logs. Don't rely on the iTunes Connect stuff.
+
+## iTunes Connect Log capture
+
+No matter if selling the app, you should make sure to set up something (AppFigures, AppViz) to capture the iTunes logs -- they don't hang around forever.
+
 ## An about view with version info
 
 Build version and number at a minimum. It's really nice when the repo hash is in there too (more so for private betas).
