@@ -24,7 +24,7 @@ No matter if selling the app, you should make sure to set up something (AppFigur
 
 ### An about view with version info
 
-Build version and number at a minimum. It's really nice when the repo hash is in there too (more so for private betas).
+Build version and number at a minimum. It's really nice when the repo hash is in there too (more so for private betas). Also be sure to list any open source packages you are using.
 
 ### An app icon
 
@@ -33,6 +33,28 @@ Build version and number at a minimum. It's really nice when the repo hash is in
 Website should have basic info, screenshots, form to contact developer, developer email/twitter handle, link to app store, analytics itself.
 
 ## Things to think about for 1.1 and beyond
+
+### Keep an accurate CHANGELOG and RELEASE NOTES
+
+### Localization
+
+### Add Testing
+
+If you haven't started, add some unit tests, add some integration tests
+
+### Setup Automated Testing on a CI system
+
+### Setup Automated Deployment on a CI system
+
+### Test the app in Instruments
+
+### Setup up integration points to work with other apps.
+
+### Create a Media Kit
+
+### Improve the Website
+
+### Setup community tools (Twitter, Forums) to interact with your users
 
 ## Related Resources:
 
