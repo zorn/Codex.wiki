@@ -32,6 +32,10 @@ Build version and number at a minimum. It's really nice when the repo hash is in
 
 Website should have basic info, screenshots, form to contact developer, developer email/twitter handle, link to app store, analytics itself.
 
+### A way to interact with your users
+
+This could be as simple as push notifications to a more robust news system.
+
 ## Things to think about for 1.1 and beyond
 
 ### Keep an accurate CHANGELOG and RELEASE NOTES
