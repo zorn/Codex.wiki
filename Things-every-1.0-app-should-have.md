@@ -38,6 +38,8 @@ Website should have basic info, screenshots, form to contact developer, develope
 
 ### Localization
 
+### Accessibility
+
 ### Add Testing
 
 If you haven't started, add some unit tests, add some integration tests
