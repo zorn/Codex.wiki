@@ -1,7 +1,3 @@
-## TODO
-
-Rename this page? iOS App Checklist
-
 ## Must Have For 1.0
 
 ### An easily accessible action to send the developer feedback 
