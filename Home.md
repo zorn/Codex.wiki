@@ -4,5 +4,5 @@ This is to be a place where I'll share all my public notes about development.
 
 Some early articles:
 
-* [[Things every 1.0 app should have]]
+* [[iOS App Checklist]]
 * [[Maintaining a modern project environment]]
