@@ -28,4 +28,6 @@ Try to update your project template to have them removed for good.
 
 Over time feel free to invite some active users to this.
 
- 
+### Refactor Mercilessly
+
+Maybe use a tool to help list the largests files and methods. These are probably ripe for refactoring.
