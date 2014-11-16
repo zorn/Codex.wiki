@@ -7,3 +7,4 @@ Some early articles:
 * [[iOS App Checklist]]
 * [[Maintaining a modern project environment]]
 * [[Swift Questions]]
+* [[Project Lifecycle]]
