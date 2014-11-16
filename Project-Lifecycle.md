@@ -12,6 +12,8 @@
 
 ## Measure
 
+* The importance of measuring success and failure metrics. 
+
 ## Learn
 
 ## Document
