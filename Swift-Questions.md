@@ -4,7 +4,7 @@ Feel free to answer questions in place. However, let Zorn move the question to t
 
 ### Q: How is `==` implemented at a language level? How does this differ from NSObject-based classes?
 
-### Q: Is there any concern that I could create two structs with the same values, append them to an Array but then when I try to do a find() I always end up with the first match index?
+### Q: Is there any concern that I could create a simple struct, make two instances of it with the same values, append them, one by one to an Array but then when I try to do a find() with the second instance I end up with the first match index instead of the second?
 
 ---- 
 
